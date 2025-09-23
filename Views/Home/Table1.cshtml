@@ -1,0 +1,228 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Table</title>
+    <style type="text/css">
+        body{
+            margin:20px 20px;
+        }
+        .table1{
+            border:5px solid black;
+            border-collapse:collapse;
+            width:400px;
+            height:200px;
+        }
+        .table1 td,.table1 th{
+            text-align:center;
+            border:1px solid black;
+        }
+        .table1 th{
+            background-color:deepskyblue;
+            color:white;
+        }
+        
+       .row1{
+            
+            background-color:lightblue;
+            
+        }
+        .row2{
+            background-color:aliceblue;
+        }
+        .table2{
+            border-top:5px solid black;
+            border-bottom:5px solid black;
+            border-collapse:collapse;
+            width:400px;
+            height:200px;
+        }
+        .table2 td, .table2 th{
+            text-align:left;
+
+        }
+        .row3{
+            border-top:1px solid black;
+
+        }
+        .row4{
+            border-bottom:1px solid black;
+        }
+        .col1{
+            background-color:lightgray;
+
+        }
+        .table2 th{
+            color:white;
+            background-color:violet;
+        }
+        .table3{
+        border:5px solid cadetblue;
+        width:400px;
+        height:200px;
+        background-color:cadetblue;
+        }
+        .table3 td,.table3 th{
+            text-align:left;
+        }
+        .col2{
+            background-color:darkblue;
+            color:white;
+        }
+        .row6{
+            color:white;
+            background-color:darkcyan;
+        }
+        .row5 {
+            color: white;
+            background-color: darkcyan;
+        }
+        .table3 th{
+            background-color:black;
+            color:white;
+        }
+
+    </style>
+
+</head>
+<body>
+    <b>Bảng 1</b>
+    <table class="table1">
+        <tr>
+            <th>Header1</th>
+            <th>Header2</th>
+            <th>Header3</th>
+        </tr>
+        <tr class="row1">
+            <td>Column1</td>
+            <td>Column2</td>
+            <td>Column3</td>
+        </tr>
+        <tr class="row2">
+            <td>Column1</td>
+            <td>Column2</td>
+            <td>Column3</td>
+        </tr>
+        <tr class="row1">
+            <td>Column1</td>
+            <td>Column2</td>
+            <td>Column3</td>
+        </tr>
+        <tr class="row2">
+            <td>Column1</td>
+            <td>Column2</td>
+            <td>Column3</td>
+        </tr>
+    
+   </table>
+   
+    <br />
+    
+    <body>
+        <b>Bảng 2</b>
+        <table class="table2">
+            <tr>
+                <th>Header1</th>
+                <th>Header2</th>
+                <th>Header3</th>
+            </tr>
+            <tr class="row3">
+                <td class="col1">Column1</td>
+                <td>Column2</td>
+                <td>Column3</td>
+            </tr>
+            <tr class="row4">
+                <td class="col1">Column1</td>
+                <td>Column2</td>
+                <td>Column3</td>
+            </tr>
+            <tr class="row3">
+                <td class="col1">Column1</td>
+                <td>Column2</td>
+                <td>Column3</td>
+            </tr>
+            <tr class="row4">
+                <td class="col1">Column1</td>
+                <td>Column2</td>
+                <td>Column3</td>
+            </tr>
+        </table>
+        <br />
+        <body>
+            <b>Bảng 3</b>
+            <table class="table3">
+                <tr>
+                    <th>Header1</th>
+                    <th>Header2</th>
+                    <th>Header3</th>
+                    <th>Header4</th>
+                </tr>
+                <tr class="row5">
+                    <td class="col2">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+                <tr class="row6">
+                    <td class="col2">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+                <tr class="row5">
+                    <td class="col2">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+                <tr class="row6">
+                    <td class="col2">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+            </table>
+            <br />
+        </body>
+        <body>
+            <b>Bảng 4</b>
+            <table class="table4">
+                <tr>
+                    <th>Topic</th>
+                    <th>Posts</th>
+                    <th>Views</th>
+                    <th>Last Post</th>
+                </tr>
+                <tr class="row5">
+                    <td class="col7">Posting Guidelines</td>
+                    <td>Forum Rules</td>
+                    <td>A Suitable Word Template</td>
+                    <td>Few HTML and CSS Issues</td>
+                </tr>
+                <tr class="row6">
+                    <td class="col7">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+                <tr class="row5">
+                    <td class="col7">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+                <tr class="row6">
+                    <td class="col">Column1</td>
+                    <td>Column2</td>
+                    <td>Column3</td>
+                    <td>Column4</td>
+                </tr>
+            </table>
+            <br />
+        </body>
+</html>
