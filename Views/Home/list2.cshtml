@@ -1,0 +1,171 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+@{
+    ViewData["Title"] = "Enlighten Designs";
+}
+
+<style>
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f0f0f0;
+        font-size: 14px;
+    }
+
+    .enlighten-container {
+        max-width: 960px;
+        margin: 20px auto;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+
+    .main-menu {
+        background-color: #E67E22;
+        padding: 0 10px;
+        height: 50px;
+    }
+
+        .main-menu ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+
+        .main-menu li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-weight: bold;
+        }
+
+
+    .header {
+        background-image: url('https://specials-images.forbesimg.com/imageserve/5f626b7bff936fd3704bea85/960x0.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 150px;
+        position: relative;
+        font-family: Georgia, cursive;
+    }
+
+    .logo {
+        position: absolute;
+        bottom: 10px;
+        right: 20px;
+        background-color: #333;
+        color: white;
+        padding: 10px 15px;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+
+
+    .main-content-area {
+        display: flex;
+        padding: 20px;
+    }
+
+    .content {
+        flex: 2;
+        padding-right: 20px;
+    }
+
+    .sidebar {
+        flex: 1;
+        border-left: 1px solid #ddd;
+        padding-left: 20px;
+    }
+
+        .sidebar h3 {
+            color: #E67E22;
+            border-bottom: 2px solid #E67E22;
+            padding-bottom: 5px;
+        }
+
+    .footer {
+        background-color: white;
+        color: grey;
+        text-align: center;
+        padding: 15px;
+        font-size: 0.9em;
+        border-top: 2px solid grey;
+    }
+
+    h2, h3, h4 {
+        color: #333;
+    }
+</style>
+
+<div class="enlighten-container">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <nav class="main-menu">
+        <ul>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">PORTFOLIO</a></li>
+            <li><a href="#">CONTACT US</a></li>
+        </ul>
+    </nav>
+
+    <header class="header">
+        <div class="logo">enlightendesigns</div>
+    </header>
+
+    <div class="main-content-area">
+        <main class="content">
+            <h2>ABOUT</h2>
+            <p>
+                Enlighten Designs is an internet solutions provider that specialises in front and
+                back end development. To view some of the web sites we have created view
+                our portfolio.
+            </p>
+            <p>
+                We are currently undergoing a face lift, so if you have any questions or would
+                like more information about the services we provide please feel free to contact
+                us.
+            </p>
+
+            <h2>CONTACT US</h2>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> (07) 853 8000</p>
+                <p><strong>Fax:</strong> (07) 853 8001</p>
+                <p><strong>Email:</strong> info@enlighten.co.nz</p>
+                <p><strong>P.O. Box:</strong> 14150, Hamilton, New Zealand</p>
+                <p> More contact information...</p>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <h3>FEATURED PROJECTS</h3>
+            <div class="project">
+                <h4>The New Zealand National Party</h4>
+                <p>We recently launched the New Zealand National Party website...</p>
+            </div>
+            <div class="project">
+                <h4>Greensets</h4>
+                <p>We recently launched the Greensets website...</p>
+            </div>
+            <div class="project">
+                <h4>Nutrition Care</h4>
+                <p>We recently launched the Nutrition Care Website...</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <p style="text-align:left"><i class="far fa-copyright"></i> 2025 Enlighten Designs - All rights reserved.</p>
+        <p style="text-align:left">Powered by Enlighten Hosting and Vadmin 3.0 VMS </p>
+        <p style="text-align: right" > About - Services - Portfolio - Contact us - Terms of Trade</p>
+    </footer>
+</div>

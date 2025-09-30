@@ -163,6 +163,13 @@
     <Content Include="Views\Home\Contact.cshtml" />
     <Content Include="Views\Home\Index.cshtml" />
     <Content Include="Views\Home\Table1.cshtml" />
+    <Content Include="Views\Home\Bai2.cshtml" />
+    <Content Include="Views\Home\Bai3.cshtml" />
+    <Content Include="Views\Home\Bai4.cshtml" />
+    <Content Include="Views\Home\list.cshtml" />
+    <Content Include="Views\Home\list2.cshtml" />
+    <Content Include="Views\Home\list3.cshtml" />
+    <Content Include="Views\Home\Lab02a.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />

@@ -28,8 +28,53 @@ namespace Lab02_24DH111420.Controllers
         }
         public ActionResult Table1()
         {
-            
 
+
+            return View();
+        }
+        public ActionResult Bai2()
+        {
+
+
+            return View();
+        }
+        public ActionResult s()
+        {
+
+
+            return View();
+        }
+
+        public ActionResult Bai3()
+        {
+
+
+            return View();
+        }
+        public ActionResult Bai4()
+        {
+
+
+            return View();
+        }
+        public ActionResult list()
+        {
+
+
+            return View();
+        }
+        public ActionResult list2()
+        {
+
+
+            return View();
+        }
+        public ActionResult list3()
+        {
+            return View();
+        }
+        public ActionResult Lab02a()
+        {
             return View();
         }
     }
